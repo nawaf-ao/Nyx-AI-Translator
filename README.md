@@ -1,6 +1,6 @@
 # Nyx-AI-Translator
 
-> Looking for Live Review and batch translation? [Try Nyx AI Translator V2](https://github.com/nawaf-ao/Nyx-AI-Translator-V2). This repository retains the original version.
+> Looking for the current version? [SubNyx — AI Subtitle Translator](https://github.com/nawaf-ao/SubNyx-AI-Subtitle-Translator) includes Live Review and season translation. This repository retains the original version.
 
 <p align="center">
   <img src="assets/logo.png" alt="Nyx-AI-Translator logo" width="180">
