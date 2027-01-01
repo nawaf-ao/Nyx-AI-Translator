@@ -1,5 +1,7 @@
 # Nyx-AI-Translator
 
+Created by [@nawaf-ao](https://github.com/nawaf-ao).
+
 > Looking for the current version? [SubNyx — AI Subtitle Translator](https://github.com/nawaf-ao/SubNyx-AI-Subtitle-Translator) includes Live Review and season translation. This repository retains the original version.
 
 <p align="center">
